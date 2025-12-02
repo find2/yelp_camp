@@ -26,6 +26,8 @@ var express = require('express'),
 //     {name: "Mountain Goat's rest", image: "https://farm7.staticflickr.com/6191/6093778029_80248222df.jpg"}
 // ]
 
+// Add comment
+
 //seedDB()
 mongoose.connect(process.env.DATABASEURL)
 // mongoose.connect("mongodb://find2:find2@ds239648.mlab.com:39648/yelp_camp")
